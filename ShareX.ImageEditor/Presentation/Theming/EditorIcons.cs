@@ -88,6 +88,7 @@ namespace ShareX.ImageEditor.Presentation.Theming
         public const string ToggleSpeechBalloonTail = AppIcons.MessageCheck;
         public const string ToggleSpeechBalloonAutoSize = AppIcons.Shrink;
         public const string ToggleRoundedCorners = ImageEffectIcons.RoundedCorner;
+        public const string ToggleArrowShowLength = AppIcons.Ruler;
         public const string ToggleEllipseShape = ToolEllipse;
         public const string ToggleFreehandArrow = ToolArrow;
         public const string PanelBackground = AppIcons.Wallpaper;

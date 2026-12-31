@@ -390,6 +390,11 @@ namespace ShareX.ImageEditor.Localization {
                 return ResourceManager.GetString("AnnotationToolbar_Shadowcolor", resourceCulture);
             }
         }
+        public static string AnnotationToolbar_Showlength {
+            get {
+                return ResourceManager.GetString("AnnotationToolbar_Showlength", resourceCulture);
+            }
+        }
         public static string AnnotationToolbar_Startingnumber {
             get {
                 return ResourceManager.GetString("AnnotationToolbar_Startingnumber", resourceCulture);

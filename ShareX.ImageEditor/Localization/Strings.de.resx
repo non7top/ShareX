@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>Schattenfarbe</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>Länge anzeigen</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>Startnummer</value>
   </data>
@@ -247,16 +250,16 @@ Möchten Sie die Änderungen speichern, bevor Sie den Bildeditor schließen?</va
     <value>Größe in alle Richtungen</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNESW" xml:space="preserve">
-    <value>Größe Nordost–Südwest</value>
+    <value>Größe Nordost-Südwest</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNS" xml:space="preserve">
-    <value>Größe Nord–Süd</value>
+    <value>Größe Nord-Süd</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNWSE" xml:space="preserve">
-    <value>Größe Nordwest–Südost</value>
+    <value>Größe Nordwest-Südost</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeWE" xml:space="preserve">
-    <value>Größe West–Ost</value>
+    <value>Größe West-Ost</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_UpArrow" xml:space="preserve">
     <value>Pfeil nach oben</value>
@@ -1141,7 +1144,7 @@ Die Zwischenablage enthält kein Bild.</value>
     <value>Zuletzt verwendet</value>
   </data>
   <data name="EffectBrowserPanel_RecentHint" xml:space="preserve">
-    <value>Klicken Sie mit der rechten Maustaste auf einen Effekt, um ihn aus „Zuletzt verwendet“ zu entfernen.</value>
+    <value>Klicken Sie mit der rechten Maustaste auf einen Effekt, um ihn aus „Zuletzt verwendet" zu entfernen.</value>
   </data>
   <data name="EffectBrowserPanel_SearchCount" xml:space="preserve">
     <value>Bildeffekte suchen... ({0})</value>
@@ -1306,7 +1309,7 @@ Die Zwischenablage enthält kein Bild.</value>
     <value>Größe: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX – Bildeditor</value>
+    <value>ShareX - Bildeditor</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Hintergrund:</value>

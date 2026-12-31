@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>رنگ سایه</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>نمایش طول</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>شماره آغاز</value>
   </data>

@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>Árnyék színe</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>Hossz megjelenítése</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>Kezdőszám</value>
   </data>
@@ -247,16 +250,16 @@ Szeretné menteni a módosításokat a képszerkesztő bezárása előtt?</value
     <value>Átméretezés minden irányban</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNESW" xml:space="preserve">
-    <value>Átméretezés ÉK–DNy</value>
+    <value>Átméretezés ÉK-DNy</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNS" xml:space="preserve">
-    <value>Átméretezés É–D</value>
+    <value>Átméretezés É-D</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNWSE" xml:space="preserve">
-    <value>Átméretezés ÉNy–DK</value>
+    <value>Átméretezés ÉNy-DK</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeWE" xml:space="preserve">
-    <value>Átméretezés Ny–K</value>
+    <value>Átméretezés Ny-K</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_UpArrow" xml:space="preserve">
     <value>Felfelé mutató nyíl</value>
@@ -1306,7 +1309,7 @@ A vágólap nem tartalmaz képet.</value>
     <value>Méret: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX – Képszerkesztő</value>
+    <value>ShareX - Képszerkesztő</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Háttér:</value>

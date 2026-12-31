@@ -73,6 +73,7 @@ namespace ShareX.ImageEditor.Presentation.Views
             toolbar.ShadowChanged += OnToolbarShadowChanged;
             toolbar.ShadowSettingsChanged += OnToolbarShadowSettingsChanged;
             toolbar.ArrowRoundedCornersChanged += OnToolbarArrowRoundedCornersChanged;
+            toolbar.ArrowShowLengthChanged += OnToolbarArrowShowLengthChanged;
             toolbar.FreehandArrowChanged += OnToolbarFreehandArrowChanged;
             toolbar.SpeechBalloonTailChanged += OnToolbarSpeechBalloonTailChanged;
             toolbar.SpeechBalloonAutoSizeChanged += OnToolbarSpeechBalloonAutoSizeChanged;
@@ -116,6 +117,7 @@ namespace ShareX.ImageEditor.Presentation.Views
             toolbar.ShadowChanged -= OnToolbarShadowChanged;
             toolbar.ShadowSettingsChanged -= OnToolbarShadowSettingsChanged;
             toolbar.ArrowRoundedCornersChanged -= OnToolbarArrowRoundedCornersChanged;
+            toolbar.ArrowShowLengthChanged -= OnToolbarArrowShowLengthChanged;
             toolbar.FreehandArrowChanged -= OnToolbarFreehandArrowChanged;
             toolbar.SpeechBalloonTailChanged -= OnToolbarSpeechBalloonTailChanged;
             toolbar.SpeechBalloonAutoSizeChanged -= OnToolbarSpeechBalloonAutoSizeChanged;
@@ -294,6 +296,17 @@ namespace ShareX.ImageEditor.Presentation.Views
             if (selected?.Tag is ArrowAnnotation arrowAnnotation && selected is global::Avalonia.Controls.Shapes.Path arrowPath)
             {
                 arrowAnnotation.RoundedCorners = isEnabled;
+                AnnotationVisualFactory.UpdateVisualControl(arrowPath, arrowAnnotation);
+            }
+        }
+
+        private void OnToolbarArrowShowLengthChanged(object? sender, bool isEnabled)
+        {
+            var selected = _selectionController.SelectedShape;
+
+            if (selected?.Tag is ArrowAnnotation arrowAnnotation && selected is global::Avalonia.Controls.Shapes.Path arrowPath)
+            {
+                arrowAnnotation.ShowLength = isEnabled;
                 AnnotationVisualFactory.UpdateVisualControl(arrowPath, arrowAnnotation);
             }
         }

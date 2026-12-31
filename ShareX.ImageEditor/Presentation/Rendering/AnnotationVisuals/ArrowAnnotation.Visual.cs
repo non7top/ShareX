@@ -37,7 +37,7 @@ public partial class ArrowAnnotation
     public Control CreateVisual()
     {
         var brush = new SolidColorBrush(Color.Parse(StrokeColor));
-        var path = new Avalonia.Controls.Shapes.Path
+        var path = new ShareX.ImageEditor.Presentation.Controls.ArrowPath
         {
             Stroke = brush,
             StrokeThickness = StrokeWidth,
@@ -49,6 +49,7 @@ public partial class ArrowAnnotation
 
         // Populate the arrow geometry using the annotation's points.
         path.Data = CreateArrowGeometry();
+        path.UpdateLengthLabel();
 
         if (ShadowEnabled)
         {
@@ -397,6 +398,7 @@ public partial class ArrowAnnotation
         arrowPath.StrokeLineCap = GetStrokeLineCap();
         arrowPath.StrokeJoin = GetStrokeJoin();
         arrowPath.Data = CreateArrowGeometry();
+        (arrowPath as ShareX.ImageEditor.Presentation.Controls.ArrowPath)?.UpdateLengthLabel();
     }
 
     private PenLineCap GetStrokeLineCap() => RoundedCorners ? PenLineCap.Round : PenLineCap.Flat;

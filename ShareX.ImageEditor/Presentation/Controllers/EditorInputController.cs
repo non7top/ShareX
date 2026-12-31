@@ -390,7 +390,7 @@ public class EditorInputController
                 _currentShape.IsHitTestVisible = false;
                 break;
             case EditorTool.Arrow:
-                var arrowAnnotation = new ArrowAnnotation { StrokeColor = vm.SelectedColor, StrokeWidth = vm.StrokeWidth, Style = vm.SelectedArrowStyle, RoundedCorners = vm.ArrowRoundedCorners, StartPoint = ToSKPoint(_startPoint), EndPoint = ToSKPoint(_startPoint) };
+                var arrowAnnotation = new ArrowAnnotation { StrokeColor = vm.SelectedColor, StrokeWidth = vm.StrokeWidth, Style = vm.SelectedArrowStyle, RoundedCorners = vm.ArrowRoundedCorners, ShowLength = vm.ArrowShowLength, StartPoint = ToSKPoint(_startPoint), EndPoint = ToSKPoint(_startPoint) };
                 ApplyShadowOptions(arrowAnnotation, vm);
                 _currentShape = arrowAnnotation.CreateVisual();
                 _currentShape.IsHitTestVisible = false;
@@ -1567,7 +1567,7 @@ public class EditorInputController
         }
 
         // Canvas coordinates are already in image-pixel space (AnnotationCanvas is sized
-        // to CanvasSize = bitmap.Width/Height). No DPI scaling needed — RenderScaling
+        // to CanvasSize = bitmap.Width/Height). No DPI scaling needed - RenderScaling
         // only affects physical display pixels, not the logical layout coordinate space.
         var cropX = (int)Math.Round(x);
         var cropY = (int)Math.Round(y);
@@ -1590,7 +1590,7 @@ public class EditorInputController
             {
                 // XIP0039 Guardrail 1: Annotation model coordinates are logical image pixels.
                 // AnnotationCanvas is sized 1:1 with the source bitmap in logical pixels,
-                // so no RenderScaling factor is needed — consistent with the Crop path.
+                // so no RenderScaling factor is needed - consistent with the Crop path.
                 // The previous code incorrectly multiplied by RenderScaling, which caused
                 // CutOut bounds to be scaled by the display DPI factor on high-DPI screens.
                 if (_cutOutDirection.Value) // Vertical

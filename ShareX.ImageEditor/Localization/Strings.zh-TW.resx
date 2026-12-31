@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>陰影色彩</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>顯示長度</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>起始編號</value>
   </data>

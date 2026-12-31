@@ -225,6 +225,12 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter, IDisposabl
         set => _viewModel.ArrowRoundedCorners = value;
     }
 
+    public bool ArrowShowLength
+    {
+        get => _viewModel.ArrowShowLength;
+        set => _viewModel.ArrowShowLength = value;
+    }
+
     public bool FreehandArrow
     {
         get => _viewModel.FreehandArrow;
@@ -306,6 +312,8 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter, IDisposabl
     public bool ShowShadow => _viewModel.ShowShadow;
 
     public bool ShowArrowRoundedCorners => _viewModel.ShowArrowRoundedCorners;
+
+    public bool ShowArrowShowLength => _viewModel.ShowArrowShowLength;
 
     public bool ShowFreehandArrow => _viewModel.ShowFreehandArrow;
 

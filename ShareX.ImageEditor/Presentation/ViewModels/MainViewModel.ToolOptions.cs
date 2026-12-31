@@ -758,6 +758,24 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         }
 
         [ObservableProperty]
+        private bool _arrowShowLength;
+
+        partial void OnArrowShowLengthChanged(bool value)
+        {
+            bool isArrow = ActiveTool == EditorTool.Arrow;
+
+            if (ActiveTool == EditorTool.Select && SelectedAnnotation != null)
+            {
+                isArrow = SelectedAnnotation is ArrowAnnotation;
+            }
+
+            if (isArrow)
+            {
+                Options.ArrowShowLength = value;
+            }
+        }
+
+        [ObservableProperty]
         private bool _freehandArrow;
 
         partial void OnFreehandArrowChanged(bool value)
@@ -1025,6 +1043,8 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
 
         public bool ShowArrowRoundedCorners => ShowArrowStyle;
 
+        public bool ShowArrowShowLength => ShowArrowStyle;
+
         public bool ShowFreehandArrow => ActiveTool switch
         {
             EditorTool.Freehand => true,
@@ -1151,6 +1171,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             OnPropertyChanged(nameof(ShowBorderStyle));
             OnPropertyChanged(nameof(ShowArrowStyle));
             OnPropertyChanged(nameof(ShowArrowRoundedCorners));
+            OnPropertyChanged(nameof(ShowArrowShowLength));
             OnPropertyChanged(nameof(ShowFreehandArrow));
             OnPropertyChanged(nameof(ShowCursorType));
             OnPropertyChanged(nameof(ShowCornerRadius));
@@ -1288,6 +1309,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     FontSize = Options.TextFontSize;
                     SelectedArrowStyle = NormalizeArrowStyle(Options.ArrowStyle);
                     ArrowRoundedCorners = Options.ArrowRoundedCorners;
+                    ArrowShowLength = Options.ArrowShowLength;
                     break;
                 case EditorTool.Cursor:
                     SelectedCursorType = NormalizeCursorType(Options.CursorType);

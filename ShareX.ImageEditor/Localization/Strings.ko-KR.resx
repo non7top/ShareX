@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>그림자 색</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>길이 표시</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>시작 번호</value>
   </data>

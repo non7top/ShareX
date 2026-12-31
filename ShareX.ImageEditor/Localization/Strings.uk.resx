@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>Колір тіні</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>Показати довжину</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>Початковий номер</value>
   </data>
@@ -352,7 +355,7 @@
 {0}</value>
   </data>
   <data name="EditorView_Flatten" xml:space="preserve">
-    <value>Об’єднати шари</value>
+    <value>Об'єднати шари</value>
   </data>
   <data name="EditorView_Margin" xml:space="preserve">
     <value>Поля</value>
@@ -448,7 +451,7 @@
     <value>Анагліф 3D</value>
   </data>
   <data name="EffectBrowserPanel_Effect_anamorphic_lens_flare" xml:space="preserve">
-    <value>Анаморфний відблиск об’єктива</value>
+    <value>Анаморфний відблиск об'єктива</value>
   </data>
   <data name="EffectBrowserPanel_Effect_anime_speed_lines" xml:space="preserve">
     <value>Лінії швидкості аніме</value>
@@ -676,7 +679,7 @@
     <value>Рамка з кіноплівки</value>
   </data>
   <data name="EffectBrowserPanel_Effect_fisheye_lens" xml:space="preserve">
-    <value>Об’єктив «риб’яче око»</value>
+    <value>Об'єктив «риб'яче око»</value>
   </data>
   <data name="EffectBrowserPanel_Effect_flip_horizontal" xml:space="preserve">
     <value>Віддзеркалити горизонтально</value>
@@ -775,7 +778,7 @@
     <value>Рамка з розплавленої лави</value>
   </data>
   <data name="EffectBrowserPanel_Effect_lens_blur" xml:space="preserve">
-    <value>Розмиття об’єктива (боке)</value>
+    <value>Розмиття об'єктива (боке)</value>
   </data>
   <data name="EffectBrowserPanel_Effect_levels" xml:space="preserve">
     <value>Рівні</value>
@@ -1012,7 +1015,7 @@
     <value>Межа Собеля</value>
   </data>
   <data name="EffectBrowserPanel_Effect_soft_diffusion" xml:space="preserve">
-    <value>М’яке розсіювання</value>
+    <value>М'яке розсіювання</value>
   </data>
   <data name="EffectBrowserPanel_Effect_solarize" xml:space="preserve">
     <value>Соляризація</value>
@@ -1120,7 +1123,7 @@
     <value>Ксилографія</value>
   </data>
   <data name="EffectBrowserPanel_Effect_wooden_frame" xml:space="preserve">
-    <value>Дерев’яна рамка</value>
+    <value>Дерев'яна рамка</value>
   </data>
   <data name="EffectBrowserPanel_Effect_x_ray_scan" xml:space="preserve">
     <value>Рентгенівське сканування</value>
@@ -1306,7 +1309,7 @@
     <value>Розмір: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX — Редактор зображень</value>
+    <value>ShareX - Редактор зображень</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Тло:</value>

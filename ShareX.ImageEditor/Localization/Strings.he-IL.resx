@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>צבע צל</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>הצג אורך</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>מספר התחלתי</value>
   </data>
@@ -247,16 +250,16 @@
     <value>שינוי גודל לכל הכיוונים</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNESW" xml:space="preserve">
-    <value>שינוי גודל צפון־מזרח–דרום־מערב</value>
+    <value>שינוי גודל צפון־מזרח-דרום־מערב</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNS" xml:space="preserve">
-    <value>שינוי גודל צפון–דרום</value>
+    <value>שינוי גודל צפון-דרום</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNWSE" xml:space="preserve">
-    <value>שינוי גודל צפון־מערב–דרום־מזרח</value>
+    <value>שינוי גודל צפון־מערב-דרום־מזרח</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeWE" xml:space="preserve">
-    <value>שינוי גודל מערב–מזרח</value>
+    <value>שינוי גודל מערב-מזרח</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_UpArrow" xml:space="preserve">
     <value>חץ למעלה</value>

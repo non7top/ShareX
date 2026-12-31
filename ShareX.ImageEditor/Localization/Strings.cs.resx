@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>Barva stínu</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>Zobrazit délku</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>Počáteční číslo</value>
   </data>
@@ -247,16 +250,16 @@ Chcete před zavřením editoru obrázků změny uložit?</value>
     <value>Změna velikosti všemi směry</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNESW" xml:space="preserve">
-    <value>Změna velikosti SV–JZ</value>
+    <value>Změna velikosti SV-JZ</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNS" xml:space="preserve">
-    <value>Změna velikosti S–J</value>
+    <value>Změna velikosti S-J</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNWSE" xml:space="preserve">
-    <value>Změna velikosti SZ–JV</value>
+    <value>Změna velikosti SZ-JV</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeWE" xml:space="preserve">
-    <value>Změna velikosti Z–V</value>
+    <value>Změna velikosti Z-V</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_UpArrow" xml:space="preserve">
     <value>Šipka nahoru</value>
@@ -1306,7 +1309,7 @@ Schránka neobsahuje obrázek.</value>
     <value>Velikost: {0}×{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX – Editor obrázků</value>
+    <value>ShareX - Editor obrázků</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Pozadí:</value>

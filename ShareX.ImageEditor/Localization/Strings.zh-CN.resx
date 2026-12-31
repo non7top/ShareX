@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>阴影颜色</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>显示长度</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>起始编号</value>
   </data>
@@ -1135,13 +1138,13 @@
     <value>收藏夹</value>
   </data>
   <data name="EffectBrowserPanel_FavoritesHint" xml:space="preserve">
-    <value>右键单击效果项可将其添加到“收藏夹”或从中移除。</value>
+    <value>右键单击效果项可将其添加到"收藏夹"或从中移除。</value>
   </data>
   <data name="EffectBrowserPanel_Recent" xml:space="preserve">
     <value>最近</value>
   </data>
   <data name="EffectBrowserPanel_RecentHint" xml:space="preserve">
-    <value>右键单击效果项可将其从“最近”中移除。</value>
+    <value>右键单击效果项可将其从"最近"中移除。</value>
   </data>
   <data name="EffectBrowserPanel_SearchCount" xml:space="preserve">
     <value>搜索图像效果... ({0})</value>

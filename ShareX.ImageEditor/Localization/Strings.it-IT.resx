@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>Colore ombra</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>Mostra lunghezza</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>Numero iniziale</value>
   </data>
@@ -304,8 +307,8 @@ Salvare le modifiche prima di chiudere l'editor di immagini?</value>
     <value>Colore di riempimento dell'area aggiunta</value>
   </data>
   <data name="EditorView_ClipboardDoesNotContainImage" xml:space="preserve">
-    <value>Impossibile caricare l’immagine dagli appunti.
-Gli appunti non contengono un’immagine.</value>
+    <value>Impossibile caricare l'immagine dagli appunti.
+Gli appunti non contengono un'immagine.</value>
   </data>
   <data name="EditorView_Copy" xml:space="preserve">
     <value>Copia</value>
@@ -338,14 +341,14 @@ Gli appunti non contengono un’immagine.</value>
     <value>Modifica colore sfumatura 2</value>
   </data>
   <data name="EditorView_FailedToDownloadImageFormat" xml:space="preserve">
-    <value>Impossibile scaricare l’immagine: {0}</value>
+    <value>Impossibile scaricare l'immagine: {0}</value>
   </data>
   <data name="EditorView_FailedToLoadImageFileFormat" xml:space="preserve">
     <value>Impossibile caricare il file immagine.
 {0}</value>
   </data>
   <data name="EditorView_FailedToLoadImageFromClipboard" xml:space="preserve">
-    <value>Impossibile caricare l’immagine dagli appunti.</value>
+    <value>Impossibile caricare l'immagine dagli appunti.</value>
   </data>
   <data name="EditorView_FileNoLongerExistsFormat" xml:space="preserve">
     <value>Il file non esiste più.
@@ -421,7 +424,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Carica immagine (Ctrl+U)</value>
   </data>
   <data name="EditorView_UrlDoesNotPointToValidImage" xml:space="preserve">
-    <value>L’URL non punta a un’immagine valida.</value>
+    <value>L'URL non punta a un'immagine valida.</value>
   </data>
   <data name="EditorView_ZoomCtrlWheel" xml:space="preserve">
     <value>Zoom (Ctrl + Rotellina)</value>
@@ -463,7 +466,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Contrasto automatico</value>
   </data>
   <data name="EffectBrowserPanel_Effect_auto_crop_image" xml:space="preserve">
-    <value>Ritaglia automaticamente l’immagine</value>
+    <value>Ritaglia automaticamente l'immagine</value>
   </data>
   <data name="EffectBrowserPanel_Effect_bevel" xml:space="preserve">
     <value>Smusso</value>
@@ -757,7 +760,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Falsi colori a infrarossi</value>
   </data>
   <data name="EffectBrowserPanel_Effect_ink_splatter_drips" xml:space="preserve">
-    <value>Schizzi d’inchiostro + Colature</value>
+    <value>Schizzi d'inchiostro + Colature</value>
   </data>
   <data name="EffectBrowserPanel_Effect_inner_shadow" xml:space="preserve">
     <value>Ombra interna</value>
@@ -847,7 +850,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Pittura a olio</value>
   </data>
   <data name="EffectBrowserPanel_Effect_oil_slick_interference" xml:space="preserve">
-    <value>Interferenza da pellicola d’olio</value>
+    <value>Interferenza da pellicola d'olio</value>
   </data>
   <data name="EffectBrowserPanel_Effect_old_camera_flash_burn" xml:space="preserve">
     <value>Bruciatura da flash vintage</value>
@@ -1186,7 +1189,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Inserisci immagine sotto</value>
   </data>
   <data name="InsertImageDialogView_BelowDescription" xml:space="preserve">
-    <value>Espande la tela verso il basso prima di aggiungere l’immagine.</value>
+    <value>Espande la tela verso il basso prima di aggiungere l'immagine.</value>
   </data>
   <data name="InsertImageDialogView_Center" xml:space="preserve">
     <value>Inserisci immagine al centro</value>
@@ -1195,7 +1198,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Mantiene le dimensioni correnti della tela.</value>
   </data>
   <data name="InsertImageDialogView_Description" xml:space="preserve">
-    <value>Scegli come posizionare l’immagine in arrivo sulla tela corrente.</value>
+    <value>Scegli come posizionare l'immagine in arrivo sulla tela corrente.</value>
   </data>
   <data name="InsertImageDialogView_ImageSummary" xml:space="preserve">
     <value>Immagine in arrivo: {0} x {1}px</value>
@@ -1204,7 +1207,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Inserisci immagine a destra</value>
   </data>
   <data name="InsertImageDialogView_RightDescription" xml:space="preserve">
-    <value>Espande la tela verso destra prima di aggiungere l’immagine.</value>
+    <value>Espande la tela verso destra prima di aggiungere l'immagine.</value>
   </data>
   <data name="InsertImageDialogView_Title" xml:space="preserve">
     <value>Inserisci immagine</value>
@@ -1246,7 +1249,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Immagine ritagliata.</value>
   </data>
   <data name="MainViewModel_ImageCutOut" xml:space="preserve">
-    <value>Sezione dell’immagine ritagliata.</value>
+    <value>Sezione dell'immagine ritagliata.</value>
   </data>
   <data name="MainViewModel_ImageEffectApplied" xml:space="preserve">
     <value>Effetto immagine applicato.</value>

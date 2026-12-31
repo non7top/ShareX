@@ -468,6 +468,7 @@ namespace ShareX.ImageEditor.Presentation.Views
                     {
                         vm.SelectedArrowStyle = arrow.Style;
                         vm.ArrowRoundedCorners = arrow.RoundedCorners;
+                        vm.ArrowShowLength = arrow.ShowLength;
                     }
                     else if (vm.SelectedAnnotation is EllipseAnnotation ellipse)
                     {
@@ -554,11 +555,11 @@ namespace ShareX.ImageEditor.Presentation.Views
                 }
                 else if (vm.ShowStartScreen)
                 {
-                    // No image loaded — show the start screen dialog
+                    // No image loaded - show the start screen dialog
                     vm.RequestStartScreen();
                 }
 
-                // Reset dirty flag after initial load — loading the image fires HistoryChanged
+                // Reset dirty flag after initial load - loading the image fires HistoryChanged
                 // and OnPreviewImageChanged which both set IsDirty=true as a side-effect.
                 vm.IsDirty = false;
             }

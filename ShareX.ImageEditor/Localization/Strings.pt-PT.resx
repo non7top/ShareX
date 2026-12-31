@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>Cor da sombra</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>Mostrar comprimento</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>Número inicial</value>
   </data>
@@ -1048,7 +1051,7 @@ A área de transferência não contém uma imagem.</value>
     <value>Temperatura / Tonalidade</value>
   </data>
   <data name="EffectBrowserPanel_Effect_text_watermark" xml:space="preserve">
-    <value>Marca-d’água de texto</value>
+    <value>Marca-d'água de texto</value>
   </data>
   <data name="EffectBrowserPanel_Effect_thermal_vision" xml:space="preserve">
     <value>Visão térmica</value>

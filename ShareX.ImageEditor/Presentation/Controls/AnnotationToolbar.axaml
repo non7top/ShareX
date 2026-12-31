@@ -543,6 +543,14 @@
                         <iconControls:IconPresenter Icon="{x:Static theming:EditorIcons.ToggleRoundedCorners}"/>
                     </Button>
                     <Button Classes="toolbar-button"
+                            Classes.active="{Binding ArrowShowLength}"
+                            Click="OnArrowShowLengthClick"
+                            IsVisible="{Binding ShowArrowShowLength}"
+                            ToolTip.Tip="{x:Static res:Strings.AnnotationToolbar_Showlength}"
+                            AutomationProperties.Name="{x:Static res:Strings.AnnotationToolbar_Showlength}">
+                        <iconControls:IconPresenter Icon="{x:Static theming:EditorIcons.ToggleArrowShowLength}"/>
+                    </Button>
+                    <Button Classes="toolbar-button"
                             Classes.active="{Binding FreehandArrow}"
                             Click="OnFreehandArrowClick"
                             IsVisible="{Binding ShowFreehandArrow}"

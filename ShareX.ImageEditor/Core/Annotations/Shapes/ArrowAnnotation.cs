@@ -24,6 +24,7 @@
 #endregion License Information (GPL v3)
 
 using SkiaSharp;
+using System.Globalization;
 
 namespace ShareX.ImageEditor.Core.Annotations;
 
@@ -45,6 +46,7 @@ public partial class ArrowAnnotation : Annotation, ICurvedSegmentAnnotation
     private const double LineArrowHeadLengthRatio = 3.0;
     private const double ArrowHeadBackCurveDepthRatio = 0.5;
     private const double ArrowHeadBackCurveControlRatio = 2.0;
+    private const double LengthLabelGap = 4.0;
     private ArrowStyle _style = ArrowStyle.Classic;
     public SKPoint CurvePoint { get; set; }
     public bool CurvePointActivated { get; set; }
@@ -52,6 +54,7 @@ public partial class ArrowAnnotation : Annotation, ICurvedSegmentAnnotation
     /// When false, the arrow is drawn with sharp (mitered) corners and flat line ends instead of rounded ones.
     /// </summary>
     public bool RoundedCorners { get; set; } = true;
+    public bool ShowLength { get; set; }
     public ArrowStyle Style
     {
         get => _style;
@@ -320,6 +323,61 @@ public partial class ArrowAnnotation : Annotation, ICurvedSegmentAnnotation
     public record struct ModernArrowHeadPoints(
         SKPoint WingLeft,
         SKPoint WingRight);
+
+    private float Length => SKPoint.Distance(StartPoint, EndPoint);
+
+    public string GetLengthText() => string.Format(CultureInfo.InvariantCulture, "{0:0} px", Length);
+
+    /// <summary>
+    /// Center and rotation of the length label. The angle is normalized so the text is never upside down,
+    /// and the label sits on the upper side of the arrow in text space.
+    /// Returns null when the arrow is too short to label.
+    /// </summary>
+    public ArrowLengthLabelPlacement? ComputeLengthLabelPlacement(double textHeight)
+    {
+        float dx = EndPoint.X - StartPoint.X;
+        float dy = EndPoint.Y - StartPoint.Y;
+
+        if (Length < 1)
+        {
+            return null;
+        }
+
+        double angle = Math.Atan2(dy, dx) * 180.0 / Math.PI;
+
+        if (angle > 90)
+        {
+            angle -= 180;
+        }
+        else if (angle <= -90)
+        {
+            angle += 180;
+        }
+
+        SKPoint anchor = CurvedSegmentHelper.HasCurve(this)
+            ? GetQuadraticMidpoint()
+            : CurvedSegmentHelper.GetMidpoint(StartPoint, EndPoint);
+
+        double radians = angle * Math.PI / 180.0;
+        double offset = (textHeight / 2.0) + (StrokeWidth / 2.0) + LengthLabelGap;
+
+        return new ArrowLengthLabelPlacement(
+            new SKPoint(
+                (float)(anchor.X + Math.Sin(radians) * offset),
+                (float)(anchor.Y - Math.Cos(radians) * offset)),
+            (float)angle);
+    }
+
+    private SKPoint GetQuadraticMidpoint()
+    {
+        SKPoint control = CurvedSegmentHelper.GetQuadraticControlPoint(this);
+
+        return new SKPoint(
+            (StartPoint.X + 2f * control.X + EndPoint.X) / 4f,
+            (StartPoint.Y + 2f * control.Y + EndPoint.Y) / 4f);
+    }
+
+    public record struct ArrowLengthLabelPlacement(SKPoint Center, float AngleDegrees);
 
     public override bool HitTest(SKPoint point, float tolerance = 5)
     {

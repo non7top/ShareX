@@ -92,6 +92,7 @@ public partial class AnnotationToolbar : UserControl
     public event EventHandler<bool>? ShadowChanged;
     public event EventHandler? ShadowSettingsChanged;
     public event EventHandler<bool>? ArrowRoundedCornersChanged;
+    public event EventHandler<bool>? ArrowShowLengthChanged;
     public event EventHandler<bool>? FreehandArrowChanged;
     public event EventHandler<bool>? SpeechBalloonTailChanged;
     public event EventHandler<bool>? SpeechBalloonAutoSizeChanged;
@@ -516,6 +517,15 @@ public partial class AnnotationToolbar : UserControl
         {
             toolbar.ArrowRoundedCorners = !toolbar.ArrowRoundedCorners;
             ArrowRoundedCornersChanged?.Invoke(this, toolbar.ArrowRoundedCorners);
+        }
+    }
+
+    private void OnArrowShowLengthClick(object? sender, RoutedEventArgs e)
+    {
+        if (DataContext is IAnnotationToolbarAdapter toolbar)
+        {
+            toolbar.ArrowShowLength = !toolbar.ArrowShowLength;
+            ArrowShowLengthChanged?.Invoke(this, toolbar.ArrowShowLength);
         }
     }
 

@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>Skuggfärg</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>Visa längd</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>Startnummer</value>
   </data>
@@ -247,16 +250,16 @@ Vill du spara ändringarna innan bildredigeraren stängs?</value>
     <value>Ändra storlek åt alla håll</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNESW" xml:space="preserve">
-    <value>Ändra storlek nordost–sydväst</value>
+    <value>Ändra storlek nordost-sydväst</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNS" xml:space="preserve">
-    <value>Ändra storlek nord–syd</value>
+    <value>Ändra storlek nord-syd</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNWSE" xml:space="preserve">
-    <value>Ändra storlek nordväst–sydost</value>
+    <value>Ändra storlek nordväst-sydost</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeWE" xml:space="preserve">
-    <value>Ändra storlek väst–öst</value>
+    <value>Ändra storlek väst-öst</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_UpArrow" xml:space="preserve">
     <value>Uppåtpil</value>
@@ -1306,7 +1309,7 @@ Urklipp innehåller ingen bild.</value>
     <value>Storlek: {0} × {1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX – Bildredigerare</value>
+    <value>ShareX - Bildredigerare</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Bakgrund:</value>

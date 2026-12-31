@@ -72,6 +72,7 @@ public interface IAnnotationToolbarAdapter : INotifyPropertyChanged
     double ShadowOffsetX { get; set; }
     double ShadowOffsetY { get; set; }
     bool ArrowRoundedCorners { get; set; }
+    bool ArrowShowLength { get; set; }
     bool FreehandArrow { get; set; }
     bool SpeechBalloonTail { get; set; }
     bool SpeechBalloonAutoSize { get; set; }
@@ -103,6 +104,7 @@ public interface IAnnotationToolbarAdapter : INotifyPropertyChanged
     bool ShowTextItalic { get; }
     bool ShowShadow { get; }
     bool ShowArrowRoundedCorners { get; }
+    bool ShowArrowShowLength { get; }
     bool ShowFreehandArrow { get; }
     bool ShowSpeechBalloonTail { get; }
     bool ShowSpeechBalloonAutoSize { get; }

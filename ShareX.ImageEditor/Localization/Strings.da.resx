@@ -102,6 +102,9 @@
   <data name="AnnotationToolbar_Shadowcolor" xml:space="preserve">
     <value>Skyggefarve</value>
   </data>
+  <data name="AnnotationToolbar_Showlength" xml:space="preserve">
+    <value>Vis længde</value>
+  </data>
   <data name="AnnotationToolbar_Startingnumber" xml:space="preserve">
     <value>Startnummer</value>
   </data>
@@ -247,16 +250,16 @@ Vil du gemme ændringerne, før billededitoren lukkes?</value>
     <value>Skift størrelse åt alle hold</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNESW" xml:space="preserve">
-    <value>Skift størrelse nordost–sydvest</value>
+    <value>Skift størrelse nordost-sydvest</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNS" xml:space="preserve">
-    <value>Skift størrelse nord–syd</value>
+    <value>Skift størrelse nord-syd</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNWSE" xml:space="preserve">
-    <value>Skift størrelse nordvest–sydost</value>
+    <value>Skift størrelse nordvest-sydost</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeWE" xml:space="preserve">
-    <value>Skift størrelse vest–øst</value>
+    <value>Skift størrelse vest-øst</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_UpArrow" xml:space="preserve">
     <value>Pil op</value>
@@ -1306,7 +1309,7 @@ Udklipsholder indeholder intet billede.</value>
     <value>Størrelse: {0} × {1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX – Billedredigering</value>
+    <value>ShareX - Billedredigering</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Baggrund:</value>
